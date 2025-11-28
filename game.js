@@ -1,4 +1,3 @@
-const questions = require("./questions"); //importa las preguntas. mandamos llamar el modulo questions.js, porque requerimos de las preguntas en la function playTrivia
 const readline = require("readline"); //mandamos llamar el modulo readline que es algo que ya esta como preescrito para trabahar en programas
 
 const rl = readline.createInterface({
@@ -30,9 +29,6 @@ function playTrivia(questions) {
     rl.close(); //cierra la interfaz de readline
   }
 }
-
-console.log("¡Bienvenido a la Trivia de Node.js!");
-playTrivia(questions); //se vuelve a llamar a questions para que la function sepa de donde sacar las preguntas en cada llamada recursiva
 
 //exports.playTrivia = playTrivia; //exporta la funcion playTrivia
 module.exports = playTrivia; //exporta directaente la funcion
